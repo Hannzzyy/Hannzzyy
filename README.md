@@ -1,4 +1,4 @@
-# Hi, I'm Hannah 👋
+# Hi, I'm Hanan👋
 
 Electrical & Control Systems Engineering student at Strathmore University, Nairobi.
 
